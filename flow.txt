@@ -1,0 +1,24 @@
+Objective:-
+1. Start Capturing KeyStrokes
+2. take a screenshot, read processes running, Get Active Window
+3. Capture Clipboard 
+4. Save in File
+5. Send file to remote device anonymously
+
+Process:-
+1. Starts on Bootup
+2. Reads processes after startup
+3. Get Active Window, Screenshot on first program start or first keyboard type or first mouse click
+4. Get Active Window when keyboard click and get active window if keyboard click resume after 10 sec i.e. 10 sec gap between click
+5. Get screenshot on keyboard click and wait 1 min to take another screenshot if nothing gets typed then stop and wait for click 
+6. Get screenshot, Active Window, Running Process every 30mins
+7. Save Everything in a file and send file to remote device every 12 hours 
+8. Auto-Delete file after sending
+
+File Format:-
+[TimeStamp] - [Active Window] - [Running Processes]
+[Clipboard]
+[text]
+
+[TimeStamp] - [Screenshot file name]
+[END]
